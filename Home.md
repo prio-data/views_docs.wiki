@@ -1,3 +1,3 @@
 # Something 
 
-[something else](./something_else.md)
+[Link](Something else)
