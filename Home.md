@@ -1,1 +1,3 @@
-Welcome to the views_docs wiki!
+# Something 
+
+[something else](something_else.md)
