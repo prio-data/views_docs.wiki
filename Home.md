@@ -1,3 +1,3 @@
 # Something 
 
-[Link](Something else)
+[[Something else]]
